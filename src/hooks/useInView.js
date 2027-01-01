@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
+// inView turns true once, when the ref'd element first enters the viewport.
 export function useInView(options = {}) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
